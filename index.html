@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelWise | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="logo">Travel<span>Wise</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li>
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="beach, temple, country..." />
+          <button id="search-btn">Search</button>
+          <button id="clear-btn" class="clear-btn">Clear</button>
+        </div>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ===== Home Introduction ===== -->
+  <section class="content">
+    <div class="hero">
+      <h1>Discover Your Perfect Destination</h1>
+      <p>
+        Welcome to TravelWise — your personal travel companion. Explore stunning
+        beaches, ancient temples, and breathtaking destinations around the globe.
+        Simply search for a <strong>beach</strong>, a <strong>temple</strong>, or a
+        <strong>country</strong> to get tailored recommendations and start planning
+        your next unforgettable adventure.
+      </p>
+      <a href="about.html" class="btn-primary">Learn More About Us</a>
+    </div>
+
+    <!-- Search results are injected here by script.js -->
+    <div id="results"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
